@@ -1,0 +1,19 @@
+name: Script bug
+description: Report a problem with a public helper script.
+title: "[Script]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: script
+    attributes:
+      label: Script
+      options:
+        - sshbridge-diagnostics.sh
+        - uninstall-linux.sh
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+
